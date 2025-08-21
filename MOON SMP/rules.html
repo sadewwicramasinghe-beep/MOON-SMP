@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moon SMP — Rules</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stars" aria-hidden="true"></div>
+
+  <div class="nav-bar">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="rules.html">Rules</a>
+    <a href="social.html">Social Sites</a>
+    <a href="applications.html">Applications</a>
+    <a href="serverip.html">Server IP</a>
+  </div>
+
+  <h1>🌑 Moon SMP Rules ⚔️💀</h1>
+
+  <ol>
+    <li><span>1️⃣ Respect Everyone 🤝</span><br>Trash talk is fine — harassment, extreme toxicity, racism, sexism, or hate speech is not. Keep it competitive, not personal.</li>
+    <li><span>2️⃣ No Cheating or Exploiting 🚫💻</span><br>No hacked clients, autoclickers, or macros. Don’t abuse glitches — report them to staff.</li>
+    <li><span>3️⃣ PvP, Raiding & Trapping Allowed ⚔️🔥</span><br>Griefing bases, stealing items, and TP-trapping are part of the game. Protect your stuff — trust no one.</li>
+    <li><span>4️⃣ No Spamming 💬❌</span><br>Don’t flood chat with repeated messages, commands, or useless spam. Avoid ALL CAPS unless you’re screaming in victory.</li>
+    <li><span>5️⃣ No Advertising 📢🚷</span><br>Don’t promote other servers, websites, or social media without permission.</li>
+    <li><span>6️⃣ Protect Your Account 🔐</span><br>You are responsible for everything done on your account. Use a strong password.</li>
+    <li><span>7️⃣ Respect Staff Decisions 👑</span><br>Don’t argue endlessly with staff. Use the appeal system if needed.</li>
+    <li><span>8️⃣ Keep Builds Within Reason 🏗️</span><br>You can build traps, but avoid offensive symbols or real-world hate imagery.</li>
+    <li><span>9️⃣ Play to Win 💥</span><br>This is Lifesteal — be ruthless, be smart, and survive.</li>
+  </ol>
+
+  <script>
+    const STAR_COUNT=400;
+    const starsLayer=document.getElementById('stars');
+    const rand=(min,max)=>Math.random()*(max-min)+min;
+    for(let i=0;i<STAR_COUNT;i++){
+      const s=document.createElement('span');
+      s.className='star';
+      const size=rand(1,2.6);
+      const dur=rand(10,20);
+      s.style.left=Math.random()*100+'vw';
+      s.style.top=rand(-100,100)+'vh';
+      s.style.width=size+'px';
+      s.style.height=size+'px';
+      s.style.animationDuration=dur+'s,3.2s';
+      starsLayer.appendChild(s);
+    }
+  </script>
+</body>
+</html>
